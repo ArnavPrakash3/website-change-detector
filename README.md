@@ -1,4 +1,6 @@
 # Website Change Detector
+Developer: Arnav Sanjeev Prakash
+Reg: 26BIT0025
 
 A Flask web application that monitors public HTTP/HTTPS pages, saves unique text snapshots, filters common noise, displays version history, and compares changes.
 
